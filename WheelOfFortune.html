@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css/style.css">
+    <title>Колесо Фортуны</title>
+</head>
+
+<body>
+    <header>
+        <a href="indexs.html"><img class="headerImg" src="img/Logo.svg" alt="логотип"></a>
+        <div class="headerObject">
+            <a href="catalog.html">
+                <h2>Каталог</h2>
+            </a>
+            <a href="adaptiveQuest.html">
+                <h2>О геймификация</h2>
+            </a>
+            <a href="blog.html">
+                <h2>Блог</h2>
+            </a>
+            <div class="headerObject">
+                <div class="search">
+                    <img class="headerImg" src="img/search.svg" alt="поиск">
+                    <p class="searchText">Поиск по сайту</p>
+                </div>
+                <a href="basket.html"><img class="headerImg" src="img/basket.svg" alt="карзина"></a>
+                <a href="profile.html"><img class="headerImg" src="img/profile.svg" alt="профиль" s></a>
+            </div>
+        </div>
+    </header>
+
+    <main style="display: flex; align-items: center;">
+        <div style="width: 100%; align-items: center; justify-content: space-between;">
+            <h1>Колесо Фортуны</h1>
+            <p>Бонусные баллы: 2250,00</p>
+        </div>
+
+        <img class="wheel" src="img/заглушка.png" alt="Колесо">
+
+        <!-- Выбор ставки -->
+        <div class="bet-section">
+            <h2>Выберите ставку</h2>
+            <button class="bet-btn" data-value="1">1</button>
+            <button class="bet-btn" data-value="5">5</button>
+            <button class="bet-btn" data-value="10">10</button>
+            <button class="bet-btn" data-value="20">20</button>
+            <button class="bet-btn" data-value="30">30</button>
+            <button class="spin-btn">Крутить за 1 бал</button>
+        </div>
+
+        <div>
+            <!-- Возможные призы -->
+            <div class="prizes-container">
+                <h2>Возможные призы</h2>
+                <div class="div-column">
+                    <div style="width: 100%;">
+                        <div class="prize-item x0">
+                            <p>x0</p>
+                            <p>Попробуй ещё раз</p>
+                        </div>
+                        <div class="prize-item x1">
+                            <p>x1</p>
+                            <p>Обычный приз</p>
+                        </div>
+                    </div>
+                    <div style="width: 100%;">
+                        <div class="prize-item x2">
+                            <p>x2</p>
+                            <p>Удовлетворение</p>
+                        </div>
+                        <div class="prize-item x5">
+                            <p>x5</p>
+                            <p>Джекпот!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- История вращений -->
+            <div class="history-container">
+                <h2>История вращений</h2>
+                <ul class="history-list">
+                    <li>
+                        <p>1.09.2025 12:03</p>
+                        <p>Ставка: 50</p>
+                        <p>Обычный приз</p>
+                        <p>+50,00</p>
+                    </li>
+                    <li>
+                        <p>1.09.2025 12:03</p>
+                        <p>Ставка: 50</p>
+                        <p>Обычный приз</p>
+                        <p>+50,00</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div style="display: flex; flex-direction: column;">
+            <h4>Телефон: +7(777) 77-77-77</h4>
+            <h4>Email: ....@gmal.com</h4>
+        </div>
+        <div>
+            <img class="footerImg" src="img/заглушка.png" alt="меседжер связи">
+            <img class="footerImg" src="img/заглушка.png" alt="меседжер связи">
+        </div>
+        <img style="height: 100%;" src="img/Logo.svg" alt="logo">
+    </footer>
+</body>
+
+</html>

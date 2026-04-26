@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css/style.css">
+    <title>Pomodoro Таймер</title>
+</head>
+
+<body>
+    <header>
+        <a href="indexs.html"><img class="headerImg" src="img/Logo.svg" alt="логотип"></a>
+        <div class="headerObject">
+            <a href="catalog.html">
+                <h2>Каталог</h2>
+            </a>
+            <a href="adaptiveQuest.html">
+                <h2>О геймификация</h2>
+            </a>
+            <a href="blog.html">
+                <h2>Блог</h2>
+            </a>
+            <div class="headerObject">
+                <div class="search">
+                    <img class="headerImg" src="img/search.svg" alt="поиск">
+                    <p class="searchText">Поиск по сайту</p>
+                </div>
+                <a href="basket.html"><img class="headerImg" src="img/basket.svg" alt="карзина"></a>
+                <a href="profile.html"><img class="headerImg" src="img/profile.svg" alt="профиль" s></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1>Pomodoro Таймер</h1>
+        <p>Техника Pomodoro помогает концентрироваться и эффективно управлять временем. Работайте по выбранному
+            интервалу, делайте перерывы и следите за своим прогрессом.</p>
+
+        <div class="timer-container">
+            <div class="timer-circle">
+                <h1>25:00</h1>
+            </div>
+            <p>Рабочая сессия</p>
+            <div class="button-group">
+                <button class="btn-start">Старт</button>
+                <button class="btn-pause">Пауза</button>
+                <button class="btn-reset">Сброс</button>
+            </div>
+            <div class="cycles-counter">
+                <p>Завершено циклов: 0</p>
+            </div>
+        </div>
+
+        <div class="settings-container">
+            <h2>Настройка</h2>
+            <form>
+                <label>
+                    Рабочее время:
+                    <input type="number" value="25"> мин
+                </label>
+                <label>
+                    Короткий перерыв:
+                    <input type="number" value="5"> мин
+                </label>
+                <label>
+                    Длинный перерыв:
+                    <input type="number" value="15"> мин
+                </label>
+                <label>
+                    Каждые:
+                    <input type="number" value="4"> цикла
+                </label>
+            </form>
+        </div>
+
+        <div class="stats-container">
+            <h2>Ваша статистика за сегодня</h2>
+            <ul>
+                <li>Рабочее время: 0 мин</li>
+                <li>Перерыв: 0 мин</li>
+                <li>Завершено сессий: 0</li>
+            </ul>
+        </div>
+    </main>
+
+
+    <footer>
+        <div style="display: flex; flex-direction: column;">
+            <h4>Телефон: +7(777) 77-77-77</h4>
+            <h4>Email: ....@gmal.com</h4>
+        </div>
+        <div>
+            <img class="footerImg" src="img/заглушка.png" alt="меседжер связи">
+            <img class="footerImg" src="img/заглушка.png" alt="меседжер связи">
+        </div>
+        <img style="height: 100%;" src="img/Logo.svg" alt="logo">
+    </footer>
+</body>
+
+</html>
